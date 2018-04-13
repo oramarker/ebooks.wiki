@@ -1,0 +1,6 @@
+1.  [Probability&Statistics](https://www.coursera.org/learn/probability-intro)
+2.  [Machine Learning](https://www.coursera.org/learn/machine-learning)
+3.  [Exploratory Data Analysis](https://www.coursera.org/learn/exploratory-data-analysis)
+4.  [Big Data Analysis with Scala and Spark](https://www.coursera.org/learn/scala-spark-big-data)
+5.  [Neural Networks and Deep Learning](https://www.coursera.org/learn/neural-networks-deep-learning)
+6.  [Data Manipulation at Scale: Systems and Algorithms](https://www.coursera.org/learn/data-manipulation)
